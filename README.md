@@ -1,4 +1,6 @@
-# AURELIA Compare 0.3.0
+# AURELIA Compare 0.3.1
+
+Git Updater dùng nhánh `main` từ bản 0.3.1. Bản cũ thiếu `Primary Branch` cần được chọn nhánh `main` hoặc cài bản này thủ công lần đầu.
 
 Plugin trang so sánh riêng theo UC07 / Sequence SD07, dùng chung danh sách YITH WooCommerce Compare miễn phí.
 
@@ -60,7 +62,7 @@ Nút xem YITH chuyển sang trang riêng, không tự mở popup. URL view cũ c
 ## Cài thử sau này khi được phép
 
 1. Dùng local/staging tương thích; sao lưu môi trường có dữ liệu trước khi triển khai.
-2. Bật WooCommerce và YITH miễn phí, sau đó cài `aurelia-compare-0.3.0.zip`.
+2. Bật WooCommerce và YITH miễn phí, sau đó cài `aurelia-compare-0.3.1.zip`.
 3. Dùng trang hiện có chứa shortcode cũ hoặc tạo trang có `[aurelia_compare]` tại môi trường được phép. Có thể đổi tên trang thành “So sánh sản phẩm”.
 4. Đảm bảo taxonomy/thành phần và dữ liệu demo đầy đủ. Cấu hình nút YITH ở cả danh mục và chi tiết nếu cần.
 5. Kiểm tra các nhánh thêm, xóa, thay thế, thiếu 2 sản phẩm và hết hàng, cả guest và đăng nhập. Giữ trang/endpoint so sánh ngoài full-page cache; kiểm tra cache/CDN không trả nhầm dữ liệu giữa khách.
